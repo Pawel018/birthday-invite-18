@@ -1,0 +1,36 @@
+@media (max-width: 768px) {
+    .container__content-video-container {
+        width: 100%;
+    }
+}
+
+@media (min-width: 768px) {
+    .container__content-video-container {
+        width: 720px;
+    }
+}
+
+@media (min-width: 991px) {
+    .container__content-video-container {
+        width: auto;
+    }
+}
+
+@media (max-width: 767px) {
+    .floating-ad {
+        width: 150px; /* 50% */
+        height: 125px;
+    }
+}
+@media (min-width: 768px) and (max-width: 991px) {
+    .floating-ad {
+        width: 210px;
+        height: 175px;
+    }
+}
+@media (min-width: 992px) {
+    .floating-ad {
+        width: 300px;
+        height: 250px;
+    }
+}
